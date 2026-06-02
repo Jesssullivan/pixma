@@ -1,0 +1,11 @@
+# Built tools (reproducible via `make`)
+pixma_decrypt
+pixma_unpack
+dec_sdata
+*.o
+
+# Firmware working artifacts — never commit Canon blobs (no redistribution)
+*.bin
+decoded.asc
+decoded.bin
+firmware.bin
